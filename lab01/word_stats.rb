@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 def word_stats(text)
   words = text.scan(/[[:alnum:]]+(?:['’-][[:alnum:]]+)*/)
   puts "Count of words in sentence - #{words.length},"
