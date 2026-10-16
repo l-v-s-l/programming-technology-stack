@@ -17,6 +17,7 @@
 | № | Назва роботи | Статус | Посилання |
 |---|---|---|---|
 | 1 | word_stats / Вгадай число / Камінь, ножиці, папір | ✅ Виконано | [lab01](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab01) |
+| 2 | Cut the cake | ✅ Виконано | [lab02](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab02) |
 
 ### Позначення статусів
 
@@ -34,9 +35,11 @@ programming-technology-stack/
 │   ├── word_stats.rb
 │   ├── guess_num.rb
 │   └── rps.rb
+├── lab02/
+│   └── cut_the_cake.rb
 └── ...
 ```
 
 ---
 
-**Останнє оновлення:** ДД.ММ.РРРР
+**Останнє оновлення:** 16.10.2026
