@@ -19,6 +19,7 @@
 | 1 | word_stats / Вгадай число / Камінь, ножиці, папір | ✅ Виконано | [lab01](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab01) |
 | 2 | Cut the cake | ✅ Виконано | [lab02](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab02) |
 | 2 | Sudoku | ✅ Виконано | [lab03](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab03) |
+| 3 | Battleship | ✅ Виконано | [lab04](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab04) |
 
 ### Позначення статусів
 
@@ -32,6 +33,7 @@
 ```text
 programming-technology-stack/
 ├── README.md
+├── .gitignore
 ├── lab01/
 │   ├── word_stats.rb
 │   ├── guess_num.rb
@@ -40,9 +42,21 @@ programming-technology-stack/
 │   └── cut_the_cake.rb
 ├── lab03/
 │   └── sudoku.rb
-└── ...
+├── lab04/
+│   ├── lib/
+│   │   ├── board.rb
+│   │   ├── errors.rb
+│   │   ├── game.rb
+│   │   ├── input.rb
+│   │   ├── menu.rb
+│   │   ├── ship.rb
+│   │   └── stats.rb
+│   └── main.rb
+└── presentation/
+    ├── SOLID_DRY_KISS_YAGNI.pdf
+    └── Singleton.pdf
 ```
 
 ---
 
-**Останнє оновлення:** 18.10.2026
+**Останнє оновлення:** 26.10.2026
