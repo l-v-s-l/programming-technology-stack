@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "date": "2026-11-10",
+    "amount_in_kopecks": 12550,
+    "category": "food",
+    "description": "Lunch at the cafe"
+  },
+  {
+    "id": 2,
+    "date": "2026-11-11",
+    "amount_in_kopecks": 8000,
+    "category": "transport",
+    "description": "Taxi"
+  },
+  {
+    "id": 3,
+    "date": "2026-10-10",
+    "amount_in_kopecks": 4500,
+    "category": "study",
+    "description": "New notebook"
+  }
+]

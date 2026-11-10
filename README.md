@@ -18,8 +18,9 @@
 |---|---|---|---|
 | 1 | word_stats / Вгадай число / Камінь, ножиці, папір | ✅ Виконано | [lab01](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab01) |
 | 2 | Cut the cake | ✅ Виконано | [lab02](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab02) |
-| 2 | Sudoku | ✅ Виконано | [lab03](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab03) |
-| 3 | Battleship | ✅ Виконано | [lab04](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab04) |
+| 3 | Sudoku | ✅ Виконано | [lab03](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab03) |
+| 4 | Battleship | ✅ Виконано | [lab04](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab04) |
+| 5 | ExpenseTracker | ✅ Виконано | [lab05](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab05) |
 
 ### Позначення статусів
 
@@ -52,6 +53,9 @@ programming-technology-stack/
 │   │   ├── ship.rb
 │   │   └── stats.rb
 │   └── main.rb
+├── lab05/
+│   ├── tracker.rb
+│   └── expenses.json
 └── presentation/
     ├── SOLID_DRY_KISS_YAGNI.pdf
     └── Singleton.pdf
@@ -59,4 +63,4 @@ programming-technology-stack/
 
 ---
 
-**Останнє оновлення:** 26.10.2026
+**Останнє оновлення:** 10.11.2026
