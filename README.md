@@ -56,11 +56,17 @@ programming-technology-stack/
 ├── lab05/
 │   ├── tracker.rb
 │   └── expenses.json
-└── presentation/
-    ├── SOLID_DRY_KISS_YAGNI.pdf
-    └── Singleton.pdf
+├── presentation/
+│   ├── SOLID_DRY_KISS_YAGNI.pdf
+│   └── Singleton.pdf
+└── test/
+    ├── data/
+    │   └── students.csv
+    ├── output/
+    │   └── report.json
+    └── report.rb  
 ```
 
 ---
 
-**Останнє оновлення:** 10.11.2026
+**Останнє оновлення:** 17.11.2026
