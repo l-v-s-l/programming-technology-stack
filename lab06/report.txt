@@ -1,0 +1,28 @@
+STATISTICAL REPORT
+Date: 2026-11-18 05:15
+Students: 3
+Subjects: 3
+Grades: 6
+Overall average: 83.00
+
+All grades:
+#    Name            Subject         Grade
+1    Ivan            Math               85
+2    Maria           Math               96
+3    Ivan            Physics            78
+4    Maria           Physics            95
+5    Oleg            Math               65
+6    Oleg            English            79
+
+Average by student:
+Maria            95.50
+Ivan             81.50
+Oleg             72.00
+
+Highest average: 95.50 (Maria)
+Lowest average: 72.00 (Oleg)
+
+Average by subject:
+Physics          86.50
+Math             82.00
+English          79.00

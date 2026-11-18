@@ -21,6 +21,7 @@
 | 3 | Sudoku | ✅ Виконано | [lab03](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab03) |
 | 4 | Battleship | ✅ Виконано | [lab04](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab04) |
 | 5 | ExpenseTracker | ✅ Виконано | [lab05](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab05) |
+| 6 | Students grade book | ✅ Виконано | [lab06](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab06) |
 
 ### Позначення статусів
 
@@ -56,6 +57,10 @@ programming-technology-stack/
 ├── lab05/
 │   ├── tracker.rb
 │   └── expenses.json
+├── lab06/
+│   ├── grade_book.rb
+│   ├── report.txt
+│   └── students.csv
 ├── presentation/
 │   ├── SOLID_DRY_KISS_YAGNI.pdf
 │   └── Singleton.pdf
@@ -69,4 +74,4 @@ programming-technology-stack/
 
 ---
 
-**Останнє оновлення:** 17.11.2026
+**Останнє оновлення:** 18.11.2026
