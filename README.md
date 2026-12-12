@@ -22,6 +22,7 @@
 | 4 | Battleship | ✅ Виконано | [lab04](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab04) |
 | 5 | ExpenseTracker | ✅ Виконано | [lab05](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab05) |
 | 6 | Students grade book | ✅ Виконано | [lab06](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab06) |
+| 7 | Orders / Validation / EventBus | ✅ Виконано | [lab07](https://github.com/l-v-s-l/programming-technology-stack/tree/main/lab07) |
 
 ### Позначення статусів
 
@@ -61,6 +62,10 @@ programming-technology-stack/
 │   ├── grade_book.rb
 │   ├── report.txt
 │   └── students.csv
+├── lab07/
+│   ├── event_bus.rb
+│   ├── orders.rb
+│   └── validation.rb
 ├── presentation/
 │   ├── SOLID_DRY_KISS_YAGNI.pdf
 │   └── Singleton.pdf
@@ -74,4 +79,4 @@ programming-technology-stack/
 
 ---
 
-**Останнє оновлення:** 18.11.2026
+**Останнє оновлення:** 12.12.2026
