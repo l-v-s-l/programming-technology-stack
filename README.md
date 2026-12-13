@@ -38,12 +38,20 @@ programming-technology-stack/
 ├── README.md
 ├── .gitignore
 ├── lab01/
-│   ├── word_stats.rb
-│   ├── guess_num.rb
-│   └── rps.rb
+│   ├── guess-number/
+│   │   ├── guess_num.rb
+│   │   └── README.md
+│   ├── rps/
+│   │   ├── README.md
+│   │   └── rps.rb
+│   └── word-stats/
+│       ├── README.md
+│       └── word_stats.rb
 ├── lab02/
-│   └── cut_the_cake.rb
+│   ├── cut_the_cake.rb
+│   └── README.md
 ├── lab03/
+│   ├── README.md
 │   └── sudoku.rb
 ├── lab04/
 │   ├── lib/
@@ -54,18 +62,27 @@ programming-technology-stack/
 │   │   ├── menu.rb
 │   │   ├── ship.rb
 │   │   └── stats.rb
-│   └── main.rb
+│   ├── main.rb
+│   └── README.md
 ├── lab05/
-│   ├── tracker.rb
-│   └── expenses.json
+│   ├── expenses.json
+│   ├── README.md
+│   └── tracker.rb
 ├── lab06/
 │   ├── grade_book.rb
+│   ├── README.md
 │   ├── report.txt
 │   └── students.csv
 ├── lab07/
-│   ├── event_bus.rb
-│   ├── orders.rb
-│   └── validation.rb
+│   ├── event-bus/
+│   │   ├── event_bus.rb
+│   │   └── README.md
+│   ├── order-processing/
+│   │   ├── orders.rb
+│   │   └── README.md
+│   └── user-data-verification/
+│       ├── README.md
+│       └── validation.rb
 ├── presentation/
 │   ├── SOLID_DRY_KISS_YAGNI.pdf
 │   └── Singleton.pdf
@@ -79,4 +96,4 @@ programming-technology-stack/
 
 ---
 
-**Останнє оновлення:** 12.12.2026
+**Останнє оновлення:** 14.12.2026
